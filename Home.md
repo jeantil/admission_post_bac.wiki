@@ -1,14 +1,14 @@
 Welcome to the admission_post_bac wiki!
 
-todo :
+Reverse : 
+* Index des variables
+* Tables & relations
 
-rassembler la documentation : 
 
-* Lister les repos github 
-* Lister les articles de presse / blog
-* ..
-
-Formuler une nouvelle demande à l'éducation nationale comprenant 
+Construction d'une nouvelle demande à l'Education Nationale :
 * La structure de la base.
 * La traduction des champs.
-* ...
+
+ToDo
+* Lister les repos github 
+* Lister les articles de presse / blog
