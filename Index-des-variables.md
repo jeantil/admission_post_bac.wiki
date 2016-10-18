@@ -1,6 +1,11 @@
+**Il s'agit ici des données saisies par l'utilisateur dans l'application web. (todo : croiser les noms de variable avec le script PSQL) **
+
+On peut retrouver une instance de démo de l'appli ici : http://www.simulation-apb.fr/
+
 # Lexique
 * AEFE= étudiant du réseau de l'agence des étudiants français à l'étranger
 * établissement français à l'étranger (EFE)
+
 # Index
 
 | Variable  	| Traduction |
