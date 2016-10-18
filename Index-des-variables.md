@@ -1,4 +1,4 @@
-**Il s'agit ici des données saisies par l'utilisateur dans l'application web. (todo : croiser les noms de variable avec le script PSQL) **
+Il s'agit ici des données saisies par l'utilisateur dans l'application web. (todo : croiser les noms de variable avec le script PSQL)
 
 On peut retrouver une instance de démo de l'appli ici : http://www.simulation-apb.fr/
 
