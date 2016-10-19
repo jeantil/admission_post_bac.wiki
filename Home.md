@@ -9,6 +9,8 @@
 ## Construction d'une nouvelle demande à l'Education Nationale :
 * La structure de la base.
 * La traduction des champs.
+* Un jeu de donnée fake.
+* Les sources du site web APB pour comprendre le cardre d'éxécution de la requête PLSQL
 
 ### ToDo
 * Synthétiser le travail de @khena (issue 6 & 12)
