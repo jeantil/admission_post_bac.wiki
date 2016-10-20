@@ -6,6 +6,9 @@
 * [Index des variables APB](https://github.com/jeantil/admission_post_bac/wiki/Index-des-variables)
 * [Simulateur communautaire de l'algo d'APB](https://github.com/jeantil/admission_post_bac/wiki/Simulateur-communautaire-de-l'algo-d'APB)
 
+## Articles:
+ * [Une analyse du code](http://ingenuingenieur.blog.lemonde.fr/2016/10/19/apb-ce-quune-premiere-analyse-du-code-source-nous-revele/)
+
 ## Construction d'une nouvelle demande à l'Education Nationale :
 * La structure de la base.
 * La traduction des champs.
