@@ -19,6 +19,8 @@
 * Un jeu de donnée fake.
 * Les sources du site web APB pour comprendre le cardre d'éxécution de la requête PLSQL
 
+Voir la [page dédiée de ce wiki](https://github.com/jeantil/admission_post_bac/wiki/Nouvelle-demande-%C3%A0-l'Education-Nationale)
+
 ### ToDo
 * Synthétiser le travail de @khena (issue 6 & 12)
 * Lister repos github & articles de presse / blog
